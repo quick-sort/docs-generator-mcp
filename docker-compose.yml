@@ -1,0 +1,43 @@
+services:
+  # ── 生产部署（拉取 ghcr.io 镜像）──
+  mcp-server:
+    image: ghcr.io/quick-sort/docs-generator-mcp:latest
+    container_name: docs-generator-mcp
+    network_mode: "host"
+    environment:
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY}
+      - ANTHROPIC_API_BASE=${ANTHROPIC_API_BASE:-https://api.anthropic.com}
+      - DOWNLOAD_BASE_URL=${DOWNLOAD_BASE_URL:-http://localhost:8000}
+      - EXCEL_TEMPLATE_DIR=/app/templates/excel
+      - WORD_TEMPLATE_DIR=/app/templates/word
+      - OUTPUT_DIR=/app/output
+      - SCHEMA_DIR=/app/schemas
+      - TZ=Asia/Shanghai
+    volumes:
+      - ./schemas:/app/schemas
+      - ./templates/excel:/app/templates/excel
+      - ./templates/word:/app/templates/word
+      - ./output:/app/output
+    restart: unless-stopped
+
+  # ── 本地开发（从源码构建）──
+  mcp-server-dev:
+    build: .
+    container_name: docs-generator-mcp-dev
+    profiles: ["dev"]
+    network_mode: "host"
+    environment:
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY}
+      - ANTHROPIC_API_BASE=${ANTHROPIC_API_BASE:-https://api.anthropic.com}
+      - DOWNLOAD_BASE_URL=${DOWNLOAD_BASE_URL:-http://localhost:8000}
+      - EXCEL_TEMPLATE_DIR=/app/templates/excel
+      - WORD_TEMPLATE_DIR=/app/templates/word
+      - OUTPUT_DIR=/app/output
+      - SCHEMA_DIR=/app/schemas
+      - TZ=Asia/Shanghai
+    volumes:
+      - ./schemas:/app/schemas
+      - ./templates/excel:/app/templates/excel
+      - ./templates/word:/app/templates/word
+      - ./output:/app/output
+    restart: unless-stopped

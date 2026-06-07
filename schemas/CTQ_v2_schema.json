@@ -1,0 +1,41 @@
+{
+  "sheet_name": "CTQ三级表单",
+  "tables": [
+    {
+      "table_name": "第一层：客户核心需求分解",
+      "header_row_index": 7,
+      "data_start_row": 8,
+      "y_context_columns": [
+        "A",
+        "C"
+      ],
+      "x_header_rows": [
+        7
+      ]
+    },
+    {
+      "table_name": "第二层：产品级指标分解",
+      "header_row_index": 33,
+      "data_start_row": 34,
+      "y_context_columns": [
+        "A",
+        "C"
+      ],
+      "x_header_rows": [
+        33
+      ]
+    },
+    {
+      "table_name": "第三层：设计级指标分解",
+      "header_row_index": 124,
+      "data_start_row": 126,
+      "y_context_columns": [
+        "A",
+        "C"
+      ],
+      "x_header_rows": [
+        124
+      ]
+    }
+  ]
+}

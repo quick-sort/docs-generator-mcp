@@ -1,0 +1,27 @@
+[project]
+name = "docs-generator-mcp"
+version = "1.0.0"
+description = "Unified document generation MCP server - Excel auto-fill and Word template generation"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    # MCP framework
+    "fastmcp[sse]>=3.2.4",
+    "mcp>=1.27.0",
+    # Excel processing
+    "openpyxl>=3.1.5",
+    "pandas>=2.0.0",
+    # Word template processing
+    "docxtpl>=0.20.2",
+    # LLM integration (Word server: field extraction & schema generation)
+    "anthropic>=0.96.0",
+    # Download API
+    "fastapi>=0.135.3",
+    "starlette>=1.0.0",
+    "uvicorn>=0.44.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.3",
+]

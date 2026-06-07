@@ -1,0 +1,436 @@
+{
+  "template_name": "CTQ关键质量特性表",
+  "file_path": "E:\\mproject\\CTQ-P000212.xlsx",
+  "version": "1.0",
+  "description": "CTQ（关键质量特性）表模板，用于客户需求分解和项目要求识别",
+  "header_info": {
+    "row_start": 3,
+    "row_end": 5,
+    "fields": [
+      {
+        "cell": "D3",
+        "name": "项目编号",
+        "example": "P000212"
+      },
+      {
+        "cell": "G3",
+        "name": "项目名称",
+        "example": "增量光栅尺"
+      },
+      {
+        "cell": "D4",
+        "name": "产品类型",
+        "example": "光栅尺"
+      },
+      {
+        "cell": "G4",
+        "name": "产品型号",
+        "example": "SON36"
+      },
+      {
+        "cell": "D5",
+        "name": "产品测试方法",
+        "example": "按照《xxx测试用例》，版本号：xxx"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "block_id": "block1",
+      "name": "第一层：客户核心需求分解",
+      "row_start": 8,
+      "row_end": 31,
+      "header_row": 7,
+      "ctq_prefix": "CTQ-CUS",
+      "columns": [
+        {
+          "col": "A",
+          "field": "CTQ层别",
+          "type": "string",
+          "example": "第一层：客户核心需求分解"
+        },
+        {
+          "col": "B",
+          "field": "父CTQ编号",
+          "type": "string",
+          "example": "/"
+        },
+        {
+          "col": "C",
+          "field": "CTQ编号",
+          "type": "string",
+          "example": "CTQ-CUS-01-01"
+        },
+        {
+          "col": "D",
+          "field": "关键质量特性(CTQ)",
+          "type": "string",
+          "example": "高精度测量与绝对精度"
+        },
+        {
+          "col": "E",
+          "field": "量化指标与目标值",
+          "type": "string",
+          "example": "分辨率：0.1/0.5/1μm可配置；系统绝对精度：±5μm/m"
+        },
+        {
+          "col": "F",
+          "field": "指标定义",
+          "type": "string",
+          "example": "系统能识别的最小位移变化及长期定位准确性"
+        },
+        {
+          "col": "G",
+          "field": "测量/验证方法",
+          "type": "string",
+          "example": "基准尺对比测量、激光干涉仪标定"
+        },
+        {
+          "col": "H",
+          "field": "目标等级/标准",
+          "type": "string",
+          "example": "必须达成"
+        },
+        {
+          "col": "I",
+          "field": "主要输出/验证责任人",
+          "type": "string",
+          "example": "光学、硬件、嵌入式、测试"
+        }
+      ]
+    },
+    {
+      "block_id": "block2",
+      "name": "第二层：产品级指标分解",
+      "row_start": 34,
+      "row_end": 68,
+      "header_row": 33,
+      "ctq_prefix": "CTQ-SYS/CTQ-REL",
+      "columns": [
+        {
+          "col": "A",
+          "field": "CTQ层别",
+          "type": "string",
+          "example": "第二层：产品级指标分解"
+        },
+        {
+          "col": "B",
+          "field": "父CTQ编号",
+          "type": "string",
+          "example": "CTQ-CUS-01-01"
+        },
+        {
+          "col": "C",
+          "field": "CTQ编号",
+          "type": "string",
+          "example": "CTQ-SYS-02-01"
+        },
+        {
+          "col": "D",
+          "field": "关键质量特性(CTQ)",
+          "type": "string",
+          "example": "光栅信号质量与细分精度"
+        },
+        {
+          "col": "E",
+          "field": "量化指标与目标值",
+          "type": "string",
+          "example": "1. 正弦信号幅值≥80%时蓝灯常亮"
+        },
+        {
+          "col": "F",
+          "field": "指标定义",
+          "type": "string",
+          "example": "信号强度与细分精度直接影响系统精度"
+        },
+        {
+          "col": "G",
+          "field": "测量/验证方法",
+          "type": "string",
+          "example": "示波器采集信号；高精度平台对比基准尺测量细分误差"
+        },
+        {
+          "col": "H",
+          "field": "目标等级/标准",
+          "type": "string",
+          "example": "必须达成"
+        },
+        {
+          "col": "I",
+          "field": "主要输出/验证责任人",
+          "type": "string",
+          "example": "光学、硬件、嵌入式、测试"
+        },
+        {
+          "col": "J",
+          "field": "验收节点",
+          "type": "string",
+          "example": "硬件、光学、软件设计后原理评审时需要体现"
+        },
+        {
+          "col": "K",
+          "field": "特性实现方案",
+          "type": "string",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "block_id": "block3_design",
+      "name": "第三层：设计级指标分解-设计类",
+      "row_start": 140,
+      "row_end": 180,
+      "header_row": 139,
+      "ctq_prefix": "CTQ-DES",
+      "columns": [
+        {
+          "col": "A",
+          "field": "CTQ层别",
+          "type": "string",
+          "example": "第三层：设计级指标分解"
+        },
+        {
+          "col": "B",
+          "field": "父CTQ编号",
+          "type": "string",
+          "example": "CTQ-SYS-02-01"
+        },
+        {
+          "col": "C",
+          "field": "CTQ编号",
+          "type": "string",
+          "example": "CTQ-DES-03-01"
+        },
+        {
+          "col": "D",
+          "field": "关键质量特性(CTQ)",
+          "type": "string",
+          "example": "光电池频率响应"
+        },
+        {
+          "col": "E",
+          "field": "量化指标与目标值",
+          "type": "string",
+          "example": "在600kHz下信号幅值衰减＜3dB，非线性度＜5%"
+        },
+        {
+          "col": "F",
+          "field": "指标定义",
+          "type": "string",
+          "example": "确保高速运动下信号不失真"
+        },
+        {
+          "col": "G",
+          "field": "测量/验证方法",
+          "type": "string",
+          "example": "高频旋转测试平台测量幅频与相频特性"
+        },
+        {
+          "col": "H",
+          "field": "目标等级/标准",
+          "type": "string",
+          "example": "设计"
+        },
+        {
+          "col": "I",
+          "field": "主要输出/验证责任人",
+          "type": "string",
+          "example": "光学、硬件、测试"
+        },
+        {
+          "col": "J",
+          "field": "验收节点",
+          "type": "string",
+          "example": "项目自测报告中需提供"
+        },
+        {
+          "col": "K",
+          "field": "特性实现方案",
+          "type": "string",
+          "example": "测试用例中需包含该测试项"
+        }
+      ]
+    },
+    {
+      "block_id": "block3_process",
+      "name": "第三层：设计级指标分解-过程/工艺类",
+      "row_start": 182,
+      "row_end": 206,
+      "header_row": 139,
+      "ctq_prefix": "CTQ-PRC",
+      "columns": [
+        {
+          "col": "A",
+          "field": "CTQ层别",
+          "type": "string",
+          "example": "第三层：设计级指标分解"
+        },
+        {
+          "col": "B",
+          "field": "父CTQ编号",
+          "type": "string",
+          "example": "CTQ-SYS-02-05"
+        },
+        {
+          "col": "C",
+          "field": "CTQ编号",
+          "type": "string",
+          "example": "CTQ-PRC-03-01"
+        },
+        {
+          "col": "D",
+          "field": "关键质量特性(CTQ)",
+          "type": "string",
+          "example": "光学装调公差控制"
+        },
+        {
+          "col": "E",
+          "field": "量化指标与目标值",
+          "type": "string",
+          "example": ""
+        },
+        {
+          "col": "F",
+          "field": "指标定义",
+          "type": "string",
+          "example": ""
+        },
+        {
+          "col": "G",
+          "field": "测量/验证方法",
+          "type": "string",
+          "example": ""
+        },
+        {
+          "col": "H",
+          "field": "目标等级/标准",
+          "type": "string",
+          "example": "过程"
+        },
+        {
+          "col": "I",
+          "field": "主要输出/验证责任人",
+          "type": "string",
+          "example": ""
+        },
+        {
+          "col": "J",
+          "field": "验收节点",
+          "type": "string",
+          "example": ""
+        },
+        {
+          "col": "K",
+          "field": "特性实现方案",
+          "type": "string",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "block_id": "block4_revision",
+      "name": "文件修订履历",
+      "row_start": 210,
+      "row_end": 213,
+      "header_row": 209,
+      "columns": [
+        {
+          "col": "A",
+          "field": "版本",
+          "type": "string",
+          "example": "A00"
+        },
+        {
+          "col": "D",
+          "field": "修订内容",
+          "type": "string",
+          "example": ""
+        },
+        {
+          "col": "G",
+          "field": "修订时间",
+          "type": "string",
+          "example": ""
+        },
+        {
+          "col": "H",
+          "field": "修订人员",
+          "type": "string",
+          "example": ""
+        },
+        {
+          "col": "K",
+          "field": "备注",
+          "type": "string",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "block_id": "block5_approval",
+      "name": "确认签字区",
+      "row_start": 215,
+      "row_end": 217,
+      "columns": [
+        {
+          "col": "A",
+          "field": "产品线确认",
+          "type": "string",
+          "example": ""
+        },
+        {
+          "col": "G",
+          "field": "开发部确认",
+          "type": "string",
+          "example": ""
+        },
+        {
+          "col": "H",
+          "field": "研发质量管理部确认",
+          "type": "string",
+          "example": ""
+        },
+        {
+          "col": "I",
+          "field": "质量管理部确认",
+          "type": "string",
+          "example": ""
+        }
+      ]
+    }
+  ],
+  "ctq_numbering_rules": {
+    "CTQ-CUS": {
+      "layer": 1,
+      "meaning": "Customer-客户需求",
+      "example": "CTQ-CUS-01-01"
+    },
+    "CTQ-SYS": {
+      "layer": 2,
+      "meaning": "System-系统级指标",
+      "example": "CTQ-SYS-02-01"
+    },
+    "CTQ-REL": {
+      "layer": 2,
+      "meaning": "Reliability-可靠性指标",
+      "example": "CTQ-REL-02-09"
+    },
+    "CTQ-DES": {
+      "layer": 3,
+      "meaning": "Design-设计级指标",
+      "example": "CTQ-DES-03-01"
+    },
+    "CTQ-PRC": {
+      "layer": 3,
+      "meaning": "Process-过程/工艺指标",
+      "example": "CTQ-PRC-03-01"
+    }
+  },
+  "statistics": {
+    "total_rows": 148,
+    "layer1_count": 8,
+    "layer2_count": 11,
+    "layer3_design_count": 18,
+    "layer3_process_count": 12
+  }
+}
