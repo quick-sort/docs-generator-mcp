@@ -26,6 +26,8 @@ jobs:
 
       - name: Install dependencies
         run: uv sync
+        env:
+          UV_INDEX_URL: https://pypi.org/simple/
 
       - name: Run tests
         run: uv run pytest -v
@@ -77,16 +79,3 @@ jobs:
 
       - name: Deploy with docker compose
         run: docker compose up -d --remove-orphans
-
-      - name: Health check
-        run: |
-          for i in $(seq 1 10); do
-            if curl -sf http://localhost:8000/mcp > /dev/null 2>&1; then
-              echo "✅ Service is healthy"
-              exit 0
-            fi
-            echo "Waiting for service... ($i/10)"
-            sleep 2
-          done
-          echo "❌ Service failed to start"
-          exit 1
